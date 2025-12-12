@@ -1,0 +1,1 @@
+SELECT strftime('%Y-%m', order_date) AS month, SUM(total) AS revenue FROM orders GROUP BY month;
